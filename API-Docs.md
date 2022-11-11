@@ -2,9 +2,7 @@
 
 ## Database Schema Design
 
-![airbnb-dbdiagram]
-
-[airbnb-dbdiagram](https://github.com/cmcohen89/ChristoBearbnb/blob/main/backend/airbnb_dbdiagram.png)
+![airbnb-dbdiagram](https://github.com/cmcohen89/ChristoBearbnb/blob/main/backend/airbnb_dbdiagram.png)
 
 ## API Documentation
 
