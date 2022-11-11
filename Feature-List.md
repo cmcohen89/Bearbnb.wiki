@@ -1,8 +1,8 @@
 ## Planned Features
 - Feature: Spots - Required 1st feature with Full CRUD
-- Feature: Bookings
-- Feature: Reviews
-- Feature: Spots search
+- Feature: Reviews - 2nd feature with CRD
+- Bonus: Bookings
+- Bonus: Spots search
 - Bonus: Google Maps on search
 - Bonus: Favorites
 - Bonus: Messaging
