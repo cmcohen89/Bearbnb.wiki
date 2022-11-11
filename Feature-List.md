@@ -1,3 +1,4 @@
+## Planned Features
 - Feature: Spots - Required 1st feature with Full CRUD
 - Feature: Bookings
 - Feature: Reviews
