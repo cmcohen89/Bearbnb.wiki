@@ -5,9 +5,7 @@ Welcome to the ChristoBearbnb wiki!
 
 ## Database Schema Design
 
-![airbnb-dbdiagram]
-
-[airbnb-dbdiagram]: ./airbnb_dbdiagram.png
+![airbnb-dbdiagram](https://raw.githubusercontent.com/cmcohen89/ChristoBearbnb/main/backend/airbnb_dbdiagram.png)
 
 ## API Documentation
 
