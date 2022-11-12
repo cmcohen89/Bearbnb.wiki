@@ -1,121 +1,117 @@
-Shape: {
+# store = { 
 
-store = { 
+#   session: {},
 
-  session: {},
+#   spots: {
 
-  spots: {
+#     allSpots: {
 
-    allSpots: {
+#       [spotId]: {
 
-      [spotId]: {
+#         spotData,
 
-        spotData,
+#       },
 
-      },
+#       optionalOrderedList: [],
 
-      optionalOrderedList: [],
+#     },
 
-    },
+#     singleSpot: {
 
-    singleSpot: {
+#       spotData,
 
-      spotData,
+#       SpotImages: [imagesData],
 
-      SpotImages: [imagesData],
+#       Owner: {
 
-      Owner: {
+#         ownerData,
 
-        ownerData,
+#       },
 
-      },
+#     },
 
-    },
+#   },
+#   reviews: {
 
-  },
-  reviews: {
+#     spot: {
 
-    spot: {
+#       [reviewId]: {
 
-      [reviewId]: {
+#         reviewData,
 
-        reviewData,
+#         User: {
 
-        User: {
+#           userData,
 
-          userData,
+#         },
 
-        },
+#         ReviewImages: [imagesData],
 
-        ReviewImages: [imagesData],
+#       },
 
-      },
+#       optionalOrderedList: [],
 
-      optionalOrderedList: [],
+#     },
 
-    },
+#     user: {
 
-    user: {
+#       [reviewId]: {
 
-      [reviewId]: {
+#         reviewData,
 
-        reviewData,
+#         User: {
 
-        User: {
+#           userData,
 
-          userData,
+#         },
 
-        },
+#         Spot: {
 
-        Spot: {
+#           spotData,
 
-          spotData,
+#         },
 
-        },
+#         ReviewImages: [imagesData],
 
-        ReviewImages: [imagesData],
+#       },
 
-      },
+#       optionalOrderedList: [],
 
-      optionalOrderedList: [],
+#     },
 
-    },
+#   },
 
-  },
+#   bookings: {
 
-  bookings: {
+#     user: {
 
-    user: {
+#       [bookingId]: {
 
-      [bookingId]: {
+#         bookingData,
 
-        bookingData,
+#         Spot: {
 
-        Spot: {
+#           spotData,
 
-          spotData,
+#         },
 
-        },
+#       },
 
-      },
+#       optionalOrderedList: [],
 
-      optionalOrderedList: [],
+#     },
 
-    },
+#     spot: {
 
-    spot: {
+#       [bookingId]: {
 
-      [bookingId]: {
+#         bookingData,
 
-        bookingData,
+#       },
+#       optionalOrderedList: [],
 
-      },
-      optionalOrderedList: [],
+#     },
 
-    },
+#   },
 
-  },
-
-};
-
-}
+# };
