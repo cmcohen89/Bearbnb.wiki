@@ -1,4 +1,4 @@
-store = { 
+`store = { 
 
   session: {},
 
@@ -114,4 +114,4 @@ store = {
 
   },
 
-};
+};`
