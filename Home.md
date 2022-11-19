@@ -9,7 +9,6 @@
 - Bonus: Spots search
 - Bonus: Google Maps on search
 - Bonus: Favorites
-- Bonus: Messaging
 - Bonus: User/host profiles
 
 # API Docs
