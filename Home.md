@@ -16,4 +16,4 @@
 https://github.com/cmcohen89/ChristoBearbnb/wiki/API-Docs
 
 # Redux State Shape
-https://github.com/cmcohen89/ChristoBearbnb/wiki/Redux-State-Shape
+![image](https://user-images.githubusercontent.com/103705214/202872070-2c7cc262-893c-4153-8d2b-12d08e36788a.png)
