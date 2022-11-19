@@ -5,7 +5,7 @@
 - Feature: Images - 3rd Feature with CRD
 
 ## Planned Features:
-- Bonus: Bookings - 4thd feature with full CRUD
+- Bonus: Bookings - 4th feature with full CRUD
 - Bonus: Spots search
 - Bonus: Google Maps on search
 - Bonus: Favorites
