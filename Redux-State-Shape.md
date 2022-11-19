@@ -1,17 +1,1 @@
-store = {  
-  session: {},
-  spots: {
-    [spotId]: {
-      spotData,
-    }
-  },
-  reviews: {
-    [reviewId]: {
-      reviewData,
-      User: {
-        userData,
-      },
-      ReviewImages: [imagesData],
-    }
-  }
-};
+![image](https://user-images.githubusercontent.com/103705214/202872061-87b452f9-3223-43c9-83b6-5c0d0c3906a6.png)
