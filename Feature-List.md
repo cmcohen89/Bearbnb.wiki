@@ -1,12 +1,12 @@
-## Planned Features
-- Feature: Spots - Required 1st feature with Full CRUD
-- Feature: Reviews - 2nd feature with CRD
+## Features
+- Feature: Spots - 1st Feature with CRUD
+- Feature: Reviews - 2nd Feature with CRUD
+- Feature: Images - 3rd Feature with CRD
 
-## Possible Bonuses if time allows:
-- Bonus: Bookings - 3rd feature with full CRUD
+## Planned Features:
+- Bonus: Bookings - 4thd feature with full CRUD
 - Bonus: Spots search
 - Bonus: Google Maps on search
 - Bonus: Favorites
 - Bonus: Messaging
 - Bonus: User/host profiles
-- Bonus: AWS Upload
