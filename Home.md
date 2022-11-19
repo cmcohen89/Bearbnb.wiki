@@ -1,6 +1,3 @@
-# API Docs
-https://github.com/cmcohen89/ChristoBearbnb/wiki/API-Docs
-
 # Feature List
 ## Features
 - Feature: Spots - 1st Feature with CRUD
@@ -14,6 +11,9 @@ https://github.com/cmcohen89/ChristoBearbnb/wiki/API-Docs
 - Bonus: Favorites
 - Bonus: Messaging
 - Bonus: User/host profiles
+
+# API Docs
+https://github.com/cmcohen89/ChristoBearbnb/wiki/API-Docs
 
 # Redux State Shape
 https://github.com/cmcohen89/ChristoBearbnb/wiki/Redux-State-Shape
